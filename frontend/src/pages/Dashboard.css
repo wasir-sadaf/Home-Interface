@@ -1,0 +1,128 @@
+/* Dashboard.css */
+
+/* Center entire dashboard with background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  /* Background image */
+  background-image: url('https://images.unsplash.com/photo-1605902711622-cfb43c4438ab?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Dashboard container */
+.dashboard {
+  background: rgba(31, 31, 46, 0.9); /* semi-transparent overlay */
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #00d4ff;
+}
+
+/* Sensors layout */
+.sensors {
+  display: flex;
+  justify-content: center; /* side by side centered */
+  gap: 30px;
+  margin-bottom: 50px;
+  width: 100%;
+  flex-wrap: wrap; /* responsive */
+}
+
+/* Appliances layout */
+.appliances {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.appliance-buttons {
+  display: flex;
+  justify-content: center; /* side by side centered */
+  gap: 20px;
+  flex-wrap: wrap; /* responsive */
+}
+
+/* Sensor card style */
+.sensor-card {
+  background: linear-gradient(145deg, #2e2e3e, #1c1c2a);
+  padding: 25px 40px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 200px;
+  width: 100%;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s;
+}
+
+.sensor-card:hover {
+  transform: translateY(-5px);
+}
+
+.sensor-card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #00d4ff;
+}
+
+.sensor-card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Appliance buttons */
+button.on,
+button.off {
+  padding: 15px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 150px;
+  text-align: center;
+}
+
+button.on {
+  background: #00d4ff;
+  color: #1f1f2e;
+  box-shadow: 0 5px 15px rgba(0, 212, 255, 0.4);
+}
+
+button.off {
+  background: #ff4d4d;
+  color: #fff;
+  box-shadow: 0 5px 15px rgba(255, 77, 77, 0.4);
+}
+
+button.on:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 212, 255, 0.6);
+}
+
+button.off:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 77, 77, 0.6);
+}
