@@ -1,13 +1,18 @@
-// src/services/api.js
+const BASE_URL = "http://localhost:5000/api";
 
 export const getSensors = async () => {
-  return { temperature: 27, humidity: 62 };
+  const res = await fetch(`${BASE_URL}/sensors`);
+  return res.json();
 };
 
 export const getAppliances = async () => {
-  return { light: false, fan: true };
+  const res = await fetch(`${BASE_URL}/appliances`);
+  return res.json();
 };
 
-export const toggleAppliance = async (device, state) => {
-  return { [device]: state };
+export const toggleAppliance = async (device) => {
+  const res = await fetch(`${BASE_URL}/appliances/${device}/toggle`, {
+    method: 'POST',
+  });
+  return res.json();
 };
