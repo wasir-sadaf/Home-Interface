@@ -1,0 +1,8 @@
+### alram status
+GET http://192.168.0.104:5000/api/alarm/status
+
+### alram on
+POST http://192.168.0.104:5000/api/alarm/on
+
+### alarm off
+POST http://192.168.0.104:5000/api/alarm/off

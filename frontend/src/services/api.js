@@ -1,6 +1,7 @@
-const BASE_URL = "http://localhost:5000/api";
+const BASE_URL = `${import.meta.env.VITE_API_URI}/api`
 
 export const getSensors = async () => {
+  console.log(BASE_URL);
   const res = await fetch(`${BASE_URL}/sensors`);
   return res.json();
 };

@@ -10,4 +10,10 @@ router.post('/sensors', homeController.updateSensors);
 router.get('/appliances', homeController.getAppliances);
 router.post('/appliances/:device/toggle', homeController.toggleAppliance);
 
+// Alarm
+router.get('/alarm/status', homeController.getAlarmStatus);
+router.post('/alarm/on', homeController.alarmOn);
+router.post('/alarm/off', homeController.alarmOff);
+
+
 module.exports = router;

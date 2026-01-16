@@ -1,0 +1,16 @@
+### Test Sensors (REAL DATA)
+GET http://192.168.0.104:5000/api/sensors
+
+
+### Test Appliances
+GET http://192.168.0.104:5000/api/appliances
+
+
+### Toggle Light
+POST http://192.168.0.104:5000/api/appliances/light/toggle
+Content-Type: application/json
+
+
+### Toggle Fan
+POST http://192.168.0.104:5000/api/appliances/fan/toggle
+Content-Type: application/json
