@@ -1,0 +1,20 @@
+.alarm-card {
+  background: linear-gradient(145deg, #2e2e3e, #1c1c2a);
+  padding: 25px 40px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 200px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+}
+
+.status-on {
+  color: #00ff9c;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.status-off {
+  color: #ff4d4d;
+  font-size: 22px;
+  font-weight: bold;
+}
